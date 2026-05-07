@@ -14,6 +14,9 @@ makedocs(
         "Getting Started" => "index.md",
 	    "Tutorial" => "tutorial/tutorial.md",
         "Examples" => "tutorial/examples.md",
+        "Development" => Any[
+            "Containers" => "development/containers.md"
+        ],
         "Library" => Any[
             "Core" => "lib/core.md",
             "Stochastic Functions" => "lib/sfuncs.md",
