@@ -1,0 +1,15 @@
+.git
+.github
+.DS_Store
+*.cov
+*.lcov
+*.log
+*.swp
+*.swn
+*.swo
+Manifest.toml
+docs/Manifest.toml
+docs/build
+docs/_build
+output
+learned_params

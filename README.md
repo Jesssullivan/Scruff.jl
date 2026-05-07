@@ -41,6 +41,20 @@ To run the tests, activate the project as above and just run `test` from the `pk
 
 Development against the Scruff codebase should _only_ be done by branching the `develop` branch.
 
+### Container development
+
+This repository includes a Podman-compatible `Containerfile` for development,
+test, and documentation environments:
+
+```bash
+podman build --target dev -t scruff-jl:dev -f Containerfile .
+podman build --target test -t scruff-jl:test -f Containerfile .
+podman build --target docs -t scruff-jl:docs -f Containerfile .
+```
+
+See the [container development documentation](docs/src/development/containers.md)
+for local checkout mounts and remote Podman host usage.
+
 ### Scruff module layout
 
 The Scruff packages are split into four (4) main modules:  `Models`, `Algorithms`, `SFuncs`, and `Operators`.
@@ -61,4 +75,3 @@ The Scruff packages are split into four (4) main modules:  `Models`, `Algorithms
 
 [codecov-img]: https://codecov.io/gh/p2t2/Scruff.jl/branch/main/graph/badge.svg
 [codecov-url]: https://codecov.io/gh/p2t2/Scruff.jl
-
