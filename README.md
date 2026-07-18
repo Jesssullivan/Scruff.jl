@@ -41,6 +41,24 @@ To run the tests, activate the project as above and just run `test` from the `pk
 
 Development against the Scruff codebase should _only_ be done by branching the `develop` branch.
 
+### Optional Nix development shell
+
+This repository includes a flake-based development shell for contributors who use
+Nix:
+
+```bash
+nix develop
+julia --project=. -e 'using Pkg; Pkg.test()'
+```
+
+To build the documentation from the same shell, instantiate the docs environment
+with a local development checkout first:
+
+```bash
+julia --project=docs -e 'using Pkg; Pkg.develop(PackageSpec(path=pwd())); Pkg.instantiate()'
+julia --project=docs docs/make.jl
+```
+
 ### Scruff module layout
 
 The Scruff packages are split into four (4) main modules:  `Models`, `Algorithms`, `SFuncs`, and `Operators`.
@@ -61,4 +79,3 @@ The Scruff packages are split into four (4) main modules:  `Models`, `Algorithms
 
 [codecov-img]: https://codecov.io/gh/p2t2/Scruff.jl/branch/main/graph/badge.svg
 [codecov-url]: https://codecov.io/gh/p2t2/Scruff.jl
-
