@@ -1,0 +1,24 @@
+{
+  "query": "How does Scruff.jl relate to CEA evidence?",
+  "endpoint": "/api/search/unified",
+  "include_cea_evidence": true,
+  "measurements": {
+    "backend_postgres_hit_count": 3,
+    "backend_solr_hit_count": 1,
+    "unified_search_total_results": 4,
+    "unified_search_fused_results": 4
+  },
+  "embedding": {
+    "model_family": "mxbai",
+    "embedding_dimensions": 1024,
+    "mock_embedding": false
+  },
+  "citations": {
+    "count": 6,
+    "unresolved_locator_count": 0,
+    "missing_claim_reference_count": 0
+  },
+  "claims": {
+    "count": 3
+  }
+}
